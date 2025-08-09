@@ -1,0 +1,625 @@
+
+{
+  "header": {
+    "reportVersion": 3,
+    "event": "Exception",
+    "trigger": "Exception",
+    "filename": "my-diagnostic.report.json",
+    "dumpEventTime": "2024-11-30T07:23:50Z",
+    "dumpEventTimeStamp": "1732962230548",
+    "processId": 7796,
+    "threadId": 0,
+    "cwd": "C:\\Users\\pheli\\OneDrive\\Documentos\\estudo\\node-cook-book\\chapter12\\diagnostiv-report",
+    "commandLine": [
+      "C:/Program Files/nodejs/node.exe",
+      "--report-uncaught-exception",
+      "server.js"
+    ],
+    "nodejsVersion": "v22.8.0",
+    "wordSize": 64,
+    "arch": "x64",
+    "platform": "win32",
+    "componentVersions": {
+      "acorn": "8.12.1",
+      "ada": "2.9.0",
+      "amaro": "0.1.8",
+      "ares": "1.33.1",
+      "brotli": "1.1.0",
+      "cjs_module_lexer": "1.2.2",
+      "cldr": "45.0",
+      "icu": "75.1",
+      "llhttp": "9.2.1",
+      "modules": "127",
+      "napi": "9",
+      "nbytes": "0.1.1",
+      "ncrypto": "0.0.1",
+      "nghttp2": "1.63.0",
+      "nghttp3": "0.7.0",
+      "ngtcp2": "1.3.0",
+      "node": "22.8.0",
+      "openssl": "3.0.13+quic",
+      "simdjson": "3.10.0",
+      "simdutf": "5.3.4",
+      "sqlite": "3.46.1",
+      "tz": "2024a",
+      "undici": "6.19.8",
+      "unicode": "15.1",
+      "uv": "1.48.0",
+      "uvwasi": "0.0.21",
+      "v8": "12.4.254.21-node.19",
+      "zlib": "1.3.0.1-motley-71660e1"
+    },
+    "release": {
+      "name": "node",
+      "headersUrl": "https://nodejs.org/download/release/v22.8.0/node-v22.8.0-headers.tar.gz",
+      "sourceUrl": "https://nodejs.org/download/release/v22.8.0/node-v22.8.0.tar.gz",
+      "libUrl": "https://nodejs.org/download/release/v22.8.0/win-x64/node.lib"
+    },
+    "osName": "Windows_NT",
+    "osRelease": "10.0.19045",
+    "osVersion": "Windows 10 Home Single Language",
+    "osMachine": "x86_64",
+    "cpus": [
+      {
+        "model": "Intel(R) Core(TM) i7-2600 CPU @ 3.40GHz",
+        "speed": 3392,
+        "user": 5309671,
+        "nice": 0,
+        "sys": 4187812,
+        "idle": 46410046,
+        "irq": 683250
+      },
+      {
+        "model": "Intel(R) Core(TM) i7-2600 CPU @ 3.40GHz",
+        "speed": 3392,
+        "user": 4515890,
+        "nice": 0,
+        "sys": 1676859,
+        "idle": 49714546,
+        "irq": 40312
+      },
+      {
+        "model": "Intel(R) Core(TM) i7-2600 CPU @ 3.40GHz",
+        "speed": 3392,
+        "user": 5996906,
+        "nice": 0,
+        "sys": 2623281,
+        "idle": 47287109,
+        "irq": 47187
+      },
+      {
+        "model": "Intel(R) Core(TM) i7-2600 CPU @ 3.40GHz",
+        "speed": 3392,
+        "user": 5587250,
+        "nice": 0,
+        "sys": 2274718,
+        "idle": 48045328,
+        "irq": 39359
+      },
+      {
+        "model": "Intel(R) Core(TM) i7-2600 CPU @ 3.40GHz",
+        "speed": 3392,
+        "user": 5640234,
+        "nice": 0,
+        "sys": 2604156,
+        "idle": 47662906,
+        "irq": 58750
+      },
+      {
+        "model": "Intel(R) Core(TM) i7-2600 CPU @ 3.40GHz",
+        "speed": 3392,
+        "user": 4773171,
+        "nice": 0,
+        "sys": 1980406,
+        "idle": 49153718,
+        "irq": 26312
+      },
+      {
+        "model": "Intel(R) Core(TM) i7-2600 CPU @ 3.40GHz",
+        "speed": 3392,
+        "user": 5884218,
+        "nice": 0,
+        "sys": 2643078,
+        "idle": 47380000,
+        "irq": 48765
+      },
+      {
+        "model": "Intel(R) Core(TM) i7-2600 CPU @ 3.40GHz",
+        "speed": 3392,
+        "user": 6233750,
+        "nice": 0,
+        "sys": 2856781,
+        "idle": 46816765,
+        "irq": 27140
+      }
+    ],
+    "networkInterfaces": [
+      {
+        "name": "Ethernet",
+        "internal": false,
+        "mac": "0a:e0:af:c4:28:46",
+        "address": "fe80::67f8:b18b:32e:666c",
+        "netmask": "ffff:ffff:ffff:ffff::",
+        "family": "IPv6",
+        "scopeid": 23
+      },
+      {
+        "name": "Ethernet",
+        "internal": false,
+        "mac": "0a:e0:af:c4:28:46",
+        "address": "192.168.2.202",
+        "netmask": "255.255.255.0",
+        "family": "IPv4"
+      },
+      {
+        "name": "Loopback Pseudo-Interface 1",
+        "internal": true,
+        "mac": "00:00:00:00:00:00",
+        "address": "::1",
+        "netmask": "ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff",
+        "family": "IPv6",
+        "scopeid": 0
+      },
+      {
+        "name": "Loopback Pseudo-Interface 1",
+        "internal": true,
+        "mac": "00:00:00:00:00:00",
+        "address": "127.0.0.1",
+        "netmask": "255.0.0.0",
+        "family": "IPv4"
+      }
+    ],
+    "host": "DESKTOP-T5HR3SU"
+  },
+  "javascriptStack": {
+    "message": "TypeError [ERR_INVALID_PROTOCOL]: Protocol \"hello:\" not supported. Expected \"http:\"",
+    "stack": [
+      "at new ClientRequest (node:_http_client:189:11)",
+      "at request (node:http:102:10)",
+      "at Object.get (node:http:113:15)",
+      "at Object.<anonymous> (C:\\Users\\pheli\\OneDrive\\Documentos\\estudo\\node-cook-book\\chapter12\\diagnostiv-report\\server.js:7:6)",
+      "at Module._compile (node:internal/modules/cjs/loader:1546:14)",
+      "at Module._extensions..js (node:internal/modules/cjs/loader:1691:10)",
+      "at Module.load (node:internal/modules/cjs/loader:1317:32)",
+      "at Module._load (node:internal/modules/cjs/loader:1127:12)",
+      "at TracingChannel.traceSync (node:diagnostics_channel:315:14)"
+    ],
+    "errorProperties": {
+      "code": "ERR_INVALID_PROTOCOL"
+    }
+  },
+  "javascriptHeap": {
+    "totalMemory": 5455872,
+    "executableMemory": 524288,
+    "totalCommittedMemory": 5455872,
+    "availableMemory": 4342177496,
+    "totalGlobalHandlesMemory": 8192,
+    "usedGlobalHandlesMemory": 2496,
+    "usedMemory": 4026960,
+    "memoryLimit": 4345298944,
+    "mallocedMemory": 163912,
+    "externalMemory": 1634478,
+    "peakMallocedMemory": 278912,
+    "nativeContextCount": 2,
+    "detachedContextCount": 0,
+    "doesZapGarbage": 0,
+    "heapSpaces": {
+      "read_only_space": {
+        "memorySize": 0,
+        "committedMemory": 0,
+        "capacity": 0,
+        "used": 0,
+        "available": 0
+      },
+      "new_space": {
+        "memorySize": 1048576,
+        "committedMemory": 1048576,
+        "capacity": 1030912,
+        "used": 550488,
+        "available": 480424
+      },
+      "old_space": {
+        "memorySize": 2838528,
+        "committedMemory": 2838528,
+        "capacity": 2789072,
+        "used": 2747736,
+        "available": 41336
+      },
+      "code_space": {
+        "memorySize": 524288,
+        "committedMemory": 524288,
+        "capacity": 491456,
+        "used": 36800,
+        "available": 454656
+      },
+      "shared_space": {
+        "memorySize": 0,
+        "committedMemory": 0,
+        "capacity": 0,
+        "used": 0,
+        "available": 0
+      },
+      "trusted_space": {
+        "memorySize": 774144,
+        "committedMemory": 774144,
+        "capacity": 756872,
+        "used": 429776,
+        "available": 327096
+      },
+      "new_large_object_space": {
+        "memorySize": 0,
+        "committedMemory": 0,
+        "capacity": 1030912,
+        "used": 0,
+        "available": 1030912
+      },
+      "large_object_space": {
+        "memorySize": 270336,
+        "committedMemory": 270336,
+        "capacity": 262160,
+        "used": 262160,
+        "available": 0
+      },
+      "code_large_object_space": {
+        "memorySize": 0,
+        "committedMemory": 0,
+        "capacity": 0,
+        "used": 0,
+        "available": 0
+      },
+      "shared_large_object_space": {
+        "memorySize": 0,
+        "committedMemory": 0,
+        "capacity": 0,
+        "used": 0,
+        "available": 0
+      },
+      "trusted_large_object_space": {
+        "memorySize": 0,
+        "committedMemory": 0,
+        "capacity": 0,
+        "used": 0,
+        "available": 0
+      }
+    }
+  },
+  "nativeStack": [
+    {
+      "pc": "0x00007ff7532b632d",
+      "symbol": "node::GetNodeReport+13309"
+    },
+    {
+      "pc": "0x00007ff7532bab52",
+      "symbol": "node::TriggerNodeReport+3666"
+    },
+    {
+      "pc": "0x00007ff7532b9ae3",
+      "symbol": "node::TriggerNodeReport+3891"
+    },
+    {
+      "pc": "0x00007ff7532b8bf1",
+      "symbol": "node::TriggerNodeReport+65"
+    },
+    {
+      "pc": "0x00007ff753351bec",
+      "symbol": "node::OnFatalError+3532"
+    },
+    {
+      "pc": "0x00007ff753353207",
+      "symbol": "node::OnFatalError+9191"
+    },
+    {
+      "pc": "0x00007ff7533513f8",
+      "symbol": "node::OnFatalError+1496"
+    },
+    {
+      "pc": "0x00007ff753e5d5af",
+      "symbol": "v8::base::CPU::has_sse41+15423"
+    },
+    {
+      "pc": "0x00007ff753e5d3e2",
+      "symbol": "v8::base::CPU::has_sse41+14962"
+    },
+    {
+      "pc": "0x00007ff753e70431",
+      "symbol": "v8::base::CPU::has_sse41+92865"
+    },
+    {
+      "pc": "0x00007ff753e83126",
+      "symbol": "v8::Isolate::NumberOfHeapSpaces+2118"
+    },
+    {
+      "pc": "0x00007ff753e82c33",
+      "symbol": "v8::Isolate::NumberOfHeapSpaces+851"
+    },
+    {
+      "pc": "0x00007ff753fa80a4",
+      "symbol": "v8::Function::Call+308"
+    },
+    {
+      "pc": "0x00007ff753373d7a",
+      "symbol": "node::OnFatalError+143194"
+    },
+    {
+      "pc": "0x00007ff7532bf906",
+      "symbol": "node::TriggerNodeReport+23558"
+    },
+    {
+      "pc": "0x00007ff753397372",
+      "symbol": "node::Start+114"
+    },
+    {
+      "pc": "0x00007ff753397dc1",
+      "symbol": "node::Start+2753"
+    },
+    {
+      "pc": "0x00007ff7534269e6",
+      "symbol": "node::LoadEnvironment+310"
+    },
+    {
+      "pc": "0x00007ff7532fa78a",
+      "symbol": "OSSL_STORE_LOADER_get0_description+179994"
+    },
+    {
+      "pc": "0x00007ff75339856b",
+      "symbol": "node::Start+4715"
+    },
+    {
+      "pc": "0x00007ff753397327",
+      "symbol": "node::Start+39"
+    },
+    {
+      "pc": "0x00007ff7530be4dc",
+      "symbol": "AES_cbc_encrypt+154380"
+    },
+    {
+      "pc": "0x00007ff754b908f8",
+      "symbol": "inflateValidate+22264"
+    },
+    {
+      "pc": "0x00007ffb93aa7374",
+      "symbol": "BaseThreadInitThunk+20"
+    },
+    {
+      "pc": "0x00007ffb93bfcc91",
+      "symbol": "RtlUserThreadStart+33"
+    }
+  ],
+  "resourceUsage": {
+    "free_memory": 8840163328,
+    "total_memory": 17129897984,
+    "rss": 28680192,
+    "available_memory": 8840163328,
+    "userCpuSeconds": 0.14,
+    "kernelCpuSeconds": 0.078,
+    "cpuConsumptionPercent": 21.8,
+    "userCpuConsumptionPercent": 14,
+    "kernelCpuConsumptionPercent": 7.8,
+    "maxRss": 49721344,
+    "pageFaults": {
+      "IORequired": 12778,
+      "IONotRequired": 0
+    },
+    "fsActivity": {
+      "reads": 4,
+      "writes": 4
+    }
+  },
+  "libuv": [
+    {
+      "type": "async",
+      "is_active": true,
+      "is_referenced": false,
+      "address": "0x000001bdb3025800"
+    },
+    {
+      "type": "async",
+      "is_active": true,
+      "is_referenced": false,
+      "address": "0x00007ff757b0e870"
+    },
+    {
+      "type": "timer",
+      "is_active": false,
+      "is_referenced": false,
+      "address": "0x000001bdb30dfd60",
+      "repeat": 0,
+      "firesInMsFromNow": -126972980,
+      "expired": true
+    },
+    {
+      "type": "check",
+      "is_active": true,
+      "is_referenced": false,
+      "address": "0x000001bdb30dfe00"
+    },
+    {
+      "type": "idle",
+      "is_active": false,
+      "is_referenced": true,
+      "address": "0x000001bdb30dfe78"
+    },
+    {
+      "type": "prepare",
+      "is_active": true,
+      "is_referenced": false,
+      "address": "0x000001bdb30dfef0"
+    },
+    {
+      "type": "check",
+      "is_active": true,
+      "is_referenced": false,
+      "address": "0x000001bdb30dff68"
+    },
+    {
+      "type": "async",
+      "is_active": true,
+      "is_referenced": false,
+      "address": "0x000001bdb30dffe0"
+    },
+    {
+      "type": "tty",
+      "is_active": false,
+      "is_referenced": true,
+      "address": "0x000001bdb15bf360",
+      "width": 112,
+      "height": 16,
+      "writeQueueSize": 0,
+      "readable": false,
+      "writable": true
+    },
+    {
+      "type": "signal",
+      "is_active": true,
+      "is_referenced": false,
+      "address": "0x000001bdb3135f60",
+      "signum": 28,
+      "signal": "SIGWINCH"
+    },
+    {
+      "type": "loop",
+      "is_active": false,
+      "address": "0x00007ff757d9ad40",
+      "loopIdleTimeSeconds": 0
+    }
+  ],
+  "workers": [
+  ],
+  "environmentVariables": {
+    "ACLOCAL_PATH": "/mingw64/share/aclocal:/usr/share/aclocal",
+    "ALLUSERSPROFILE": "C:\\ProgramData",
+    "APPDATA": "C:\\Users\\pheli\\AppData\\Roaming",
+    "ChocolateyInstall": "C:\\ProgramData\\chocolatey",
+    "ChocolateyLastPathUpdate": "133012482302622288",
+    "ChocolateyToolsLocation": "C:\\tools",
+    "CHROME_CRASHPAD_PIPE_NAME": "\\\\.\\pipe\\crashpad_18476_URUSLVNUCXJEMSNP",
+    "COLORTERM": "truecolor",
+    "COMMONPROGRAMFILES": "C:\\Program Files\\Common Files",
+    "CommonProgramFiles(x86)": "C:\\Program Files (x86)\\Common Files",
+    "CommonProgramW6432": "C:\\Program Files\\Common Files",
+    "COMPUTERNAME": "DESKTOP-T5HR3SU",
+    "COMSPEC": "C:\\Windows\\system32\\cmd.exe",
+    "CONFIG_SITE": "/etc/config.site",
+    "DISPLAY": "needs-to-be-defined",
+    "DriverData": "C:\\Windows\\System32\\Drivers\\DriverData",
+    "EXEPATH": "C:\\Program Files\\Git\\bin",
+    "FPS_BROWSER_APP_PROFILE_STRING": "Internet Explorer",
+    "FPS_BROWSER_USER_PROFILE_STRING": "Default",
+    "GIT_ASKPASS": "c:\\Users\\pheli\\AppData\\Local\\Programs\\Microsoft VS Code\\resources\\app\\extensions\\git\\dist\\askpass.sh",
+    "HOME": "C:\\Users\\pheli",
+    "HOMEDRIVE": "C:",
+    "HOMEPATH": "\\Users\\pheli",
+    "HOSTNAME": "DESKTOP-T5HR3SU",
+    "INFOPATH": "/usr/local/info:/usr/share/info:/usr/info:/share/info",
+    "JAVA_HOME": "C:\\Program Files\\Java\\jdk1.8.0_331\\bin",
+    "LANG": "en_US.UTF-8",
+    "LOCALAPPDATA": "C:\\Users\\pheli\\AppData\\Local",
+    "LOGONSERVER": "\\\\DESKTOP-T5HR3SU",
+    "MANPATH": "/mingw64/local/man:/mingw64/share/man:/usr/local/man:/usr/share/man:/usr/man:/share/man",
+    "MAVEN_HOME": "C:\\Users\\pheli\\apache-maven-3.8.6",
+    "MINGW_CHOST": "x86_64-w64-mingw32",
+    "MINGW_PACKAGE_PREFIX": "mingw-w64-x86_64",
+    "MINGW_PREFIX": "/mingw64",
+    "MSYSTEM": "MINGW64",
+    "MSYSTEM_CARCH": "x86_64",
+    "MSYSTEM_CHOST": "x86_64-w64-mingw32",
+    "MSYSTEM_PREFIX": "/mingw64",
+    "NODE_PATH": "C:\\Users\\pheli\\AppData\\Roaming\\npm\\node_modules",
+    "NUMBER_OF_PROCESSORS": "8",
+    "NVM_HOME": "C:\\Users\\pheli\\AppData\\Roaming\\nvm",
+    "NVM_SYMLINK": "C:\\Program Files\\nodejs",
+    "NVTOOLSEXT_PATH": "C:\\Program Files\\NVIDIA Corporation\\NvToolsExt\\",
+    "OLDPWD": "/c/Users/pheli/OneDrive/Documentos/estudo/node-cook-book",
+    "OneDrive": "C:\\Users\\pheli\\OneDrive",
+    "OneDriveConsumer": "C:\\Users\\pheli\\OneDrive",
+    "ORIGINAL_PATH": "C:\\Program Files\\Git\\mingw64\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Users\\pheli\\bin;C:\\Program Files\\Common Files\\Oracle\\Java\\javapath;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0;C:\\Windows\\System32\\OpenSSH;C:\\Program Files\\dotnet;C:\\Program Files\\Microsoft SQL Server\\130\\Tools\\Binn;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\Program Files\\Git\\cmd;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit;C:\\Program Files (x86)\\Java\\javacc-6.0.1\\javacc-6.0.1\\bin;C:\\Program Files\\Java\\jdk1.8.0_331\\bin;C:\\ProgramData\\chocolatey\\bin;C:\\Users\\pheli\\apache-maven-3.8.6\\bin;C:\\Program Files\\Java\\jdk1.8.0_331\\bin;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2020.3.0;C:\\Users\\pheli\\AppData\\Roaming\\nvm;C:\\Program Files\\nodejs;C:\\Program Files\\Docker\\Docker\\resources\\bin;C:\\Users\\pheli\\AppData\\Local\\Programs\\Python\\Python39\\Scripts;C:\\Users\\pheli\\AppData\\Local\\Programs\\Python\\Python39;C:\\Users\\pheli\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\pheli\\.dotnet\\tools;C:\\Users\\pheli\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\pheli\\AppData\\Roaming\\npm;C:\\Users\\pheli\\flutter\\bin;C:\\Program Files\\heroku\\bin;C:\\Program Files (x86)\\Java\\javacc-6.0.1\\javacc-6.0.1\\bin;C:\\Users\\pheli\\ghc-9.2.3-x86_64-unknown-mingw32\\ghc-9.2.3-x86_64-unknown-mingw32\\bin;C:\\Users\\pheli\\AppData\\Roaming\\cabal\\bin;C:\\Program Files\\Racket;C:\\Users\\pheli\\AppData\\Roaming\\npm;C:\\Users\\pheli\\AppData\\Roaming\\nvm;C:\\Program Files\\nodejs",
+    "ORIGINAL_TEMP": "/tmp",
+    "ORIGINAL_TMP": "/tmp",
+    "ORIGINAL_XDG_CURRENT_DESKTOP": "undefined",
+    "OS": "Windows_NT",
+    "PATH": "C:\\Users\\pheli\\bin;C:\\Program Files\\Git\\mingw64\\bin;C:\\Program Files\\Git\\usr\\local\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Program Files\\Git\\mingw64\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Users\\pheli\\bin;C:\\Program Files\\Common Files\\Oracle\\Java\\javapath;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0;C:\\Windows\\System32\\OpenSSH;C:\\Program Files\\dotnet;C:\\Program Files\\Microsoft SQL Server\\130\\Tools\\Binn;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\Program Files\\Git\\cmd;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit;C:\\Program Files (x86)\\Java\\javacc-6.0.1\\javacc-6.0.1\\bin;C:\\Program Files\\Java\\jdk1.8.0_331\\bin;C:\\ProgramData\\chocolatey\\bin;C:\\Users\\pheli\\apache-maven-3.8.6\\bin;C:\\Program Files\\Java\\jdk1.8.0_331\\bin;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\Nsight Compute 2020.3.0;C:\\Users\\pheli\\AppData\\Roaming\\nvm;C:\\Program Files\\nodejs;C:\\Program Files\\Docker\\Docker\\resources\\bin;C:\\Users\\pheli\\AppData\\Local\\Programs\\Python\\Python39\\Scripts;C:\\Users\\pheli\\AppData\\Local\\Programs\\Python\\Python39;C:\\Users\\pheli\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\pheli\\.dotnet\\tools;C:\\Users\\pheli\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\pheli\\AppData\\Roaming\\npm;C:\\Users\\pheli\\flutter\\bin;C:\\Program Files\\heroku\\bin;C:\\Program Files (x86)\\Java\\javacc-6.0.1\\javacc-6.0.1\\bin;C:\\Users\\pheli\\ghc-9.2.3-x86_64-unknown-mingw32\\ghc-9.2.3-x86_64-unknown-mingw32\\bin;C:\\Users\\pheli\\AppData\\Roaming\\cabal\\bin;C:\\Program Files\\Racket;C:\\Users\\pheli\\AppData\\Roaming\\npm;C:\\Users\\pheli\\AppData\\Roaming\\nvm;C:\\Program Files\\nodejs;C:\\Program Files\\Git\\usr\\bin\\vendor_perl;C:\\Program Files\\Git\\usr\\bin\\core_perl",
+    "PATHEXT": ".COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC",
+    "PKG_CONFIG_PATH": "/mingw64/lib/pkgconfig:/mingw64/share/pkgconfig",
+    "PLINK_PROTOCOL": "ssh",
+    "PROCESSOR_ARCHITECTURE": "AMD64",
+    "PROCESSOR_IDENTIFIER": "Intel64 Family 6 Model 42 Stepping 7, GenuineIntel",
+    "PROCESSOR_LEVEL": "6",
+    "PROCESSOR_REVISION": "2a07",
+    "ProgramData": "C:\\ProgramData",
+    "PROGRAMFILES": "C:\\Program Files",
+    "ProgramFiles(x86)": "C:\\Program Files (x86)",
+    "ProgramW6432": "C:\\Program Files",
+    "PS1": "\\[\u001b]633;A\u0007\\]\\[\\033]0;$TITLEPREFIX:$PWD\\007\\]\\n\\[\\033[32m\\]\\u@\\h \\[\\033[35m\\]$MSYSTEM \\[\\033[33m\\]\\w\\[\\033[36m\\]`__git_ps1`\\[\\033[0m\\]\\n$ \\[\u001b]633;B\u0007\\]",
+    "PSModulePath": "C:\\Program Files\\WindowsPowerShell\\Modules;C:\\Windows\\system32\\WindowsPowerShell\\v1.0\\Modules",
+    "PUBLIC": "C:\\Users\\Public",
+    "PWD": "/c/Users/pheli/OneDrive/Documentos/estudo/node-cook-book/chapter12/diagnostiv-report",
+    "SESSIONNAME": "Console",
+    "SHELL": "C:\\Program Files\\Git\\usr\\bin\\bash.exe",
+    "SHLVL": "1",
+    "SSH_ASKPASS": "/mingw64/bin/git-askpass.exe",
+    "SYSTEMDRIVE": "C:",
+    "SYSTEMROOT": "C:\\Windows",
+    "TEMP": "C:\\Users\\pheli\\AppData\\Local\\Temp",
+    "TERM_PROGRAM": "vscode",
+    "TERM_PROGRAM_VERSION": "1.95.3",
+    "TMP": "C:\\Users\\pheli\\AppData\\Local\\Temp",
+    "TMPDIR": "C:\\Users\\pheli\\AppData\\Local\\Temp",
+    "USERDOMAIN": "DESKTOP-T5HR3SU",
+    "USERDOMAIN_ROAMINGPROFILE": "DESKTOP-T5HR3SU",
+    "USERNAME": "pheli",
+    "USERPROFILE": "C:\\Users\\pheli",
+    "VSCODE_GIT_ASKPASS_EXTRA_ARGS": "",
+    "VSCODE_GIT_ASKPASS_MAIN": "c:\\Users\\pheli\\AppData\\Local\\Programs\\Microsoft VS Code\\resources\\app\\extensions\\git\\dist\\askpass-main.js",
+    "VSCODE_GIT_ASKPASS_NODE": "C:\\Users\\pheli\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe",
+    "VSCODE_GIT_IPC_HANDLE": "\\\\.\\pipe\\vscode-git-5c06ad0709-sock",
+    "WINDIR": "C:\\Windows",
+    "_": "/usr/bin/winpty",
+    "_MSYS2_BASH": "C:\\tools\\msys64\\usr\\bin\\bash.exe",
+    "_MSYS2_PREFIX": "x86_64"
+  },
+  "sharedObjects": [
+    "C:\\Program Files\\nodejs\\node.exe",
+    "C:\\Windows\\SYSTEM32\\ntdll.dll",
+    "C:\\Windows\\System32\\KERNEL32.DLL",
+    "C:\\Windows\\System32\\KERNELBASE.dll",
+    "C:\\Windows\\System32\\WS2_32.dll",
+    "C:\\Windows\\System32\\RPCRT4.dll",
+    "C:\\Windows\\SYSTEM32\\dbghelp.dll",
+    "C:\\Windows\\System32\\CRYPT32.dll",
+    "C:\\Windows\\System32\\ucrtbase.dll",
+    "C:\\Windows\\System32\\ADVAPI32.dll",
+    "C:\\Windows\\System32\\msvcrt.dll",
+    "C:\\Windows\\System32\\sechost.dll",
+    "C:\\Windows\\System32\\bcrypt.dll",
+    "C:\\Windows\\System32\\USER32.dll",
+    "C:\\Windows\\System32\\win32u.dll",
+    "C:\\Windows\\System32\\GDI32.dll",
+    "C:\\Windows\\System32\\gdi32full.dll",
+    "C:\\Windows\\System32\\msvcp_win.dll",
+    "C:\\Windows\\System32\\ole32.dll",
+    "C:\\Windows\\System32\\combase.dll",
+    "C:\\Windows\\System32\\PSAPI.DLL",
+    "C:\\Windows\\System32\\SHELL32.dll",
+    "C:\\Windows\\SYSTEM32\\IPHLPAPI.DLL",
+    "C:\\Windows\\SYSTEM32\\USERENV.dll",
+    "C:\\Windows\\SYSTEM32\\WINMM.dll",
+    "C:\\Windows\\SYSTEM32\\dbgcore.DLL",
+    "C:\\Windows\\SYSTEM32\\CRYPTBASE.DLL",
+    "C:\\Windows\\System32\\IMM32.DLL",
+    "C:\\Windows\\SYSTEM32\\powrprof.dll",
+    "C:\\Windows\\SYSTEM32\\UMPDC.dll",
+    "C:\\Windows\\system32\\uxtheme.dll",
+    "C:\\Windows\\system32\\mswsock.dll",
+    "C:\\Windows\\System32\\bcryptprimitives.dll",
+    "C:\\Windows\\SYSTEM32\\kernel.appcore.dll",
+    "C:\\Windows\\System32\\NSI.dll",
+    "C:\\Windows\\SYSTEM32\\dhcpcsvc6.DLL",
+    "C:\\Windows\\SYSTEM32\\dhcpcsvc.DLL",
+    "C:\\Windows\\SYSTEM32\\DNSAPI.dll",
+    "C:\\Windows\\system32\\napinsp.dll",
+    "C:\\Windows\\system32\\pnrpnsp.dll",
+    "C:\\Windows\\system32\\wshbth.dll",
+    "C:\\Windows\\system32\\NLAapi.dll",
+    "C:\\Windows\\System32\\winrnr.dll"
+  ]
+}
